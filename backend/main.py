@@ -46,6 +46,8 @@ from backend.security import APIBoundary, HEADERS
 from backend.presentation import present_analysis
 from backend.places import nearest_place, search_key
 
+import utils.transport
+import utils.session
 load_dotenv(Path(__file__).parent / ".env")
 DATA = Path(__file__).parent / "data/locations"
 ROOT = Path(__file__).resolve().parent.parent
